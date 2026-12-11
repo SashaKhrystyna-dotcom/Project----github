@@ -221,6 +221,86 @@ body {
 .footer-bottom div { display: flex; gap: 22px; }
 .footer-bottom a { font-size: 12px; }
 
+.analytics-section {
+    padding: 110px 0;
+    background: var(--ink);
+    color: #fff;
+}
+
+.analytics-section .section-kicker {
+    color: var(--lime);
+}
+
+.analytics-section h2 {
+    margin: 0;
+    font-family: Georgia, serif;
+    font-size: clamp(42px, 5vw, 68px);
+    font-weight: 400;
+    line-height: 1;
+    letter-spacing: -3px;
+}
+
+.analytics-intro {
+    max-width: 460px;
+    margin: 0 0 8px auto;
+    color: rgba(255, 255, 255, 0.58);
+    line-height: 1.7;
+}
+
+.stat-card {
+    position: relative;
+    min-height: 220px;
+    height: 100%;
+    padding: 28px;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    background: rgba(255, 255, 255, 0.025);
+    transition: transform 0.25s ease, border-color 0.25s ease, background 0.25s ease;
+}
+
+.stat-card:hover {
+    transform: translateY(-6px);
+    border-color: var(--lime);
+    background: rgba(216, 255, 115, 0.06);
+}
+
+.stat-index {
+    display: block;
+    margin-bottom: 38px;
+    color: var(--lime);
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.stat-number {
+    display: block;
+    font-family: Georgia, serif;
+    font-size: clamp(48px, 6vw, 76px);
+    font-weight: 400;
+    line-height: 1;
+}
+
+.stat-card p {
+    margin: 14px 0 0;
+    color: rgba(255, 255, 255, 0.58);
+    font-size: 13px;
+}
+
+.analytics-progress {
+    padding: 22px 28px;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    color: rgba(255, 255, 255, 0.72);
+}
+
+.analytics-progress .progress {
+    height: 4px;
+    border-radius: 0;
+    background: rgba(255, 255, 255, 0.12);
+}
+
+.analytics-progress .progress-bar {
+    background: var(--lime);
+}
+
 @media (max-width: 991.98px) {
     .navbar { height: 72px; }
     .navbar-collapse { margin: 8px -12px 0; border-radius: 8px; padding: 18px; background: #17211b; }
@@ -251,4 +331,25 @@ body {
     .footer-content { padding: 48px 0 36px; }
     .footer-bottom { min-height: 110px; align-items: center; flex-direction: column; justify-content: center; gap: 12px; text-align: center; }
     .footer-bottom div { gap: 14px; }
+
+    .analytics-section {
+        padding: 72px 0;
+    }
+
+    .analytics-section h2 {
+        letter-spacing: -2px;
+    }
+
+    .analytics-intro {
+        margin: 20px 0 0;
+    }
+
+    .stat-card {
+        min-height: 180px;
+        padding: 20px;
+    }
+
+    .stat-index {
+        margin-bottom: 28px;
+    }
 }
