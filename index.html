@@ -228,6 +228,49 @@
             </div>
         </section>
 
+        <section class="escape-section" id="escape">
+            <div class="container">
+                <div class="escape-layout">
+                    <div class="escape-visual">
+                        <img id="escapeImage" src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1200&q=90" alt="Гірський краєвид">
+                        <div class="escape-location">
+                            <span>Поточна рекомендація</span>
+                            <strong id="placeLabel">Тихий край серед хмар</strong>
+                        </div>
+                    </div>
+
+                    <div class="escape-panel">
+                        <p class="section-kicker">Який маршрут обрати?</p>
+                        <h2>Обери свою<br><em>хвилю.</em></h2>
+                        <p class="escape-copy">Скажи, з чим ти хочеш зустрітись у наступній подорожі.</p>
+
+                        <div class="mood-list" role="group" aria-label="Оберіть настрій подорожі">
+                            <button type="button" class="mood-button active" data-mood="Спокій" data-place="Тихий край серед хмар" data-image="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1200&q=90">
+                                <span class="mood-number">01</span>
+                                <span class="mood-name">Спокій</span>
+                                <span class="mood-arrow">↗</span>
+                            </button>
+                            <button type="button" class="mood-button" data-mood="Пригоди" data-place="Шлях до сонця" data-image="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=90">
+                                <span class="mood-number">02</span>
+                                <span class="mood-name">Пригоди</span>
+                                <span class="mood-arrow">↗</span>
+                            </button>
+                            <button type="button" class="mood-button" data-mood="Романтика" data-place="Секретний куточок моря" data-image="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=90">
+                                <span class="mood-number">03</span>
+                                <span class="mood-name">Романтика</span>
+                                <span class="mood-arrow">↗</span>
+                            </button>
+                        </div>
+
+                        <a class="escape-link" href="#journeys">
+                            Переглянути маршрут
+                            <span>→</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
         <section class="route-marquee" aria-label="Популярні напрямки">
             <div class="route-track">
                 <div class="route-item">Ісландія <span>↗</span></div>
@@ -317,6 +360,25 @@
     <script>
         const progressBar = document.querySelector('.scroll-progress span');
         const backToTop = document.querySelector('.back-to-top');
+
+        document.querySelectorAll('.mood-button').forEach((button) => {
+            button.addEventListener('click', () => {
+                document.querySelectorAll('.mood-button').forEach((item) => item.classList.remove('active'));
+                button.classList.add('active');
+
+                const placeLabel = document.querySelector('#placeLabel');
+                const escapeImage = document.querySelector('#escapeImage');
+
+                placeLabel.textContent = button.dataset.place;
+                escapeImage.style.opacity = '0.35';
+
+                window.setTimeout(() => {
+                    escapeImage.src = button.dataset.image;
+                    escapeImage.alt = button.dataset.place;
+                    escapeImage.style.opacity = '1';
+                }, 180);
+            });
+        });
 
         function updateScrollEffects() {
             const scrollTop = window.scrollY;
