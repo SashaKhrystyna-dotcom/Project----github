@@ -11,95 +11,102 @@
 </head>
 
 <body>
-
-
-
-    <nav class="navbar navbar-expand-lg bg-body-tertiary">
-        <div class="container-fluid">
-            <a class="navbar-brand" href="#">My site</a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
-                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
-                aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarSupportedContent">
-                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
-                    <li class="nav-item">
-                        <a class="nav-link active" aria-current="page" href="#">Home</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#">Contact</a>
-                    </li>
-                    <li class="nav-item dropdown">
-                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
-                            aria-expanded="false">
-                            Dropdown
-                        </a>
-                        <ul class="dropdown-menu">
-                            <li><a class="dropdown-item" href="#">I dont know</a></li>
-                            <li><a class="dropdown-item" href="#">Another action</a></li>
-                            <li>
-                                <hr class="dropdown-divider">
-                            </li>
-                            <li><a class="dropdown-item" href="#">Something else here</a></li>
-                        </ul>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link disabled" aria-disabled="true">Disabled</a>
-                    </li>
-                </ul>
-                <form class="d-flex" role="search">
-                    <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
-                    <button class="btn btn-outline-success" type="submit">Search</button>
-                </form>
+    <header>
+        <nav class="navbar navbar-expand-lg fixed-top">
+            <div class="container">
+                <a class="navbar-brand" href="#">
+                    <span class="brand-mark">N</span>
+                    <span>NOMAD</span>
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+                    aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="mainNav">
+                    <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                        <li class="nav-item"><a class="nav-link active" href="#home">Головна</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#journeys">Мандри</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#gallery">Галерея</a></li>
+                    </ul>
+                    <a class="btn nav-cta" href="#gallery">Знайти натхнення</a>
+                </div>
             </div>
-        </div>
-    </nav>
+        </nav>
+
+        <section class="hero" id="home">
+            <div class="hero-overlay"></div>
+            <div class="container position-relative">
+                <div class="row align-items-center min-vh-100">
+                    <div class="col-lg-8">
+                        <p class="hero-eyebrow"><span></span> Європа · Азія · Світ</p>
+                        <h1>Йди туди,<br><em>де чувуєш себе живим.</em></h1>
+                        <p class="hero-copy">Підібрати маршрут — це лише початок. Ми створюємо мандрівки, які ти запам’ятаєш назавжди.</p>
+                        <div class="hero-actions">
+                            <a class="btn hero-primary" href="#journeys">Обрати маршрут <span>↗</span></a>
+                            <a class="hero-play" href="#gallery" aria-label="Переглянути галерею">
+                                <span>▶</span> Дивитись історії
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <a class="scroll-link" href="#journeys">Гортати вниз <span>↓</span></a>
+        </section>
+    </header>
 
     <main>
-        <section class="cards-section py-5">
+        <section class="journeys-section" id="journeys">
             <div class="container">
-                <div class="text-center mb-4">
-                    <h1 class="fw-bold">Our cards</h1>
-                    <p class="text-secondary mb-0">Discover our latest services and features.</p>
+                <div class="section-heading">
+                    <div>
+                        <p class="section-kicker">Обрані напрями</p>
+                        <h2>Місця, які варто<br>відчути на власні очі</h2>
+                    </div>
+                    <a class="text-link" href="#gallery">Усі маршрути <span>→</span></a>
                 </div>
 
                 <div class="row g-4">
-                    <div class="col-12 col-md-6 col-lg-4">
-                        <article class="card h-100 shadow-sm border-0">
-                            <div class="card-body p-4">
-                                <div class="card-icon mb-3" aria-hidden="true">01</div>
-                                <h2 class="card-title h4">Modern design</h2>
-                                <p class="card-text text-secondary">
-                                    Clean layouts, thoughtful details and a responsive interface for every screen.
-                                </p>
-                                <a href="#" class="btn btn-primary">Learn more</a>
+                    <div class="col-lg-4 col-md-6">
+                        <article class="journey-card">
+                            <div class="card-image-wrap">
+                                <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=900&q=85" alt="Alpine mountains">
+                                <span class="card-tag">Топ напрямок</span>
+                                <span class="card-number">01</span>
+                            </div>
+                            <div class="card-content">
+                                <p>Швейцарські Альпи · 7 днів</p>
+                                <h3>У синіх висотах</h3>
+                                <a href="#gallery">Дізнатись більше <span>↗</span></a>
                             </div>
                         </article>
                     </div>
 
-                    <div class="col-12 col-md-6 col-lg-4">
-                        <article class="card h-100 shadow-sm border-0">
-                            <div class="card-body p-4">
-                                <div class="card-icon mb-3" aria-hidden="true">02</div>
-                                <h2 class="card-title h4">Fast performance</h2>
-                                <p class="card-text text-secondary">
-                                    Optimized components help create smooth and reliable user experiences.
-                                </p>
-                                <a href="#" class="btn btn-primary">Learn more</a>
+                    <div class="col-lg-4 col-md-6">
+                        <article class="journey-card">
+                            <div class="card-image-wrap">
+                                <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=85" alt="Tropical beach">
+                                <span class="card-tag">Море</span>
+                                <span class="card-number">02</span>
+                            </div>
+                            <div class="card-content">
+                                <p>Балі · 10 днів</p>
+                                <h3>Між океаном і джунглями</h3>
+                                <a href="#gallery">Дізнатись більше <span>↗</span></a>
                             </div>
                         </article>
                     </div>
 
-                    <div class="col-12 col-md-6 col-lg-4">
-                        <article class="card h-100 shadow-sm border-0">
-                            <div class="card-body p-4">
-                                <div class="card-icon mb-3" aria-hidden="true">03</div>
-                                <h2 class="card-title h4">Easy to use</h2>
-                                <p class="card-text text-secondary">
-                                    Intuitive features make navigation and everyday tasks simple and convenient.
-                                </p>
-                                <a href="#" class="btn btn-primary">Learn more</a>
+                    <div class="col-lg-4 col-md-6">
+                        <article class="journey-card">
+                            <div class="card-image-wrap">
+                                <img src="https://images.unsplash.com/photo-1530789253388-582c481c54b0?auto=format&fit=crop&w=900&q=85" alt="Road through dramatic landscape">
+                                <span class="card-tag">Пригоди</span>
+                                <span class="card-number">03</span>
+                            </div>
+                            <div class="card-content">
+                                <p>Ісландія · 9 днів</p>
+                                <h3>На край дикої природи</h3>
+                                <a href="#gallery">Дізнатись більше <span>↗</span></a>
                             </div>
                         </article>
                     </div>
@@ -107,90 +114,84 @@
             </div>
         </section>
 
-        <section class="carousel-section py-5">
+        <section class="gallery-section" id="gallery">
             <div class="container">
-                <div class="text-center mb-4">
-                    <h2 class="fw-bold">Photo gallery</h2>
-                    <p class="text-secondary mb-0">Four places that inspire our next journey.</p>
+                <div class="section-heading gallery-heading">
+                    <div>
+                        <p class="section-kicker">Живі історії</p>
+                        <h2>Світ у кадрі</h2>
+                    </div>
+                    <p>Зупинись на мить.<br>Інколи саме так починається подорож.</p>
                 </div>
 
-                <div id="travelCarousel" class="carousel slide shadow rounded overflow-hidden" data-bs-ride="carousel">
+                <div id="travelCarousel" class="carousel slide gallery-carousel" data-bs-ride="carousel">
                     <div class="carousel-indicators">
-                        <button type="button" data-bs-target="#travelCarousel" data-bs-slide-to="0" class="active"
-                            aria-current="true" aria-label="Slide 1"></button>
-                        <button type="button" data-bs-target="#travelCarousel" data-bs-slide-to="1"
-                            aria-label="Slide 2"></button>
-                        <button type="button" data-bs-target="#travelCarousel" data-bs-slide-to="2"
-                            aria-label="Slide 3"></button>
-                        <button type="button" data-bs-target="#travelCarousel" data-bs-slide-to="3"
-                            aria-label="Slide 4"></button>
+                        <button type="button" data-bs-target="#travelCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Слайд 1"></button>
+                        <button type="button" data-bs-target="#travelCarousel" data-bs-slide-to="1" aria-label="Слайд 2"></button>
+                        <button type="button" data-bs-target="#travelCarousel" data-bs-slide-to="2" aria-label="Слайд 3"></button>
+                        <button type="button" data-bs-target="#travelCarousel" data-bs-slide-to="3" aria-label="Слайд 4"></button>
                     </div>
 
                     <div class="carousel-inner">
                         <div class="carousel-item active">
-                            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1400&q=80"
-                                class="d-block w-100 gallery-image" alt="Mountain lake at sunrise">
-                            <div class="carousel-caption d-none d-md-block">
-                                <h3>Mountain escape</h3>
-                                <p>Discover peaceful views far from the city.</p>
+                            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1600&q=90" class="d-block w-100" alt="Mountain lake">
+                            <div class="carousel-caption">
+                                <span>01 / 04</span>
+                                <h3>Ранкова тиша</h3>
                             </div>
                         </div>
-
                         <div class="carousel-item">
-                            <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=1400&q=80"
-                                class="d-block w-100 gallery-image" alt="Forest in the mountains">
-                            <div class="carousel-caption d-none d-md-block">
-                                <h3>Into the forest</h3>
-                                <p>Fresh air and unforgettable green landscapes.</p>
+                            <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=1600&q=90" class="d-block w-100" alt="Mountain road">
+                            <div class="carousel-caption">
+                                <span>02 / 04</span>
+                                <h3>Дорога до вершин</h3>
                             </div>
                         </div>
-
                         <div class="carousel-item">
-                            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1400&q=80"
-                                class="d-block w-100 gallery-image" alt="Tropical beach and ocean">
-                            <div class="carousel-caption d-none d-md-block">
-                                <h3>Ocean adventure</h3>
-                                <p>Relax beside clear water and golden sand.</p>
+                            <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=1600&q=90" class="d-block w-100" alt="Lake and cabin">
+                            <div class="carousel-caption">
+                                <span>03 / 04</span>
+                                <h3>Будинок біля озера</h3>
                             </div>
                         </div>
-
                         <div class="carousel-item">
-                            <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=1400&q=80"
-                                class="d-block w-100 gallery-image" alt="Cabin beside a mountain lake">
-                            <div class="carousel-caption d-none d-md-block">
-                                <h3>Quiet retreat</h3>
-                                <p>Find a cozy place surrounded by nature.</p>
+                            <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1600&q=90" class="d-block w-100" alt="Desert landscape">
+                            <div class="carousel-caption">
+                                <span>04 / 04</span>
+                                <h3>Горизонт свободи</h3>
                             </div>
                         </div>
                     </div>
 
                     <button class="carousel-control-prev" type="button" data-bs-target="#travelCarousel" data-bs-slide="prev">
-                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-                        <span class="visually-hidden">Previous</span>
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span><span class="visually-hidden">Попередній</span>
                     </button>
                     <button class="carousel-control-next" type="button" data-bs-target="#travelCarousel" data-bs-slide="next">
-                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
-                        <span class="visually-hidden">Next</span>
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span><span class="visually-hidden">Наступний</span>
                     </button>
                 </div>
             </div>
         </section>
     </main>
 
-
-
-
-
-
-
-
-
-
-
-
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-top">
+                <div>
+                    <p class="section-kicker">Наступна зупинка</p>
+                    <h2>Твоя історія<br>починається тут.</h2>
+                </div>
+                <a class="footer-button" href="mailto:hello@nomad.com">Написати нам <span>↗</span></a>
+            </div>
+            <div class="footer-bottom">
+                <a class="navbar-brand footer-brand" href="#"><span class="brand-mark">N</span><span>NOMAD</span></a>
+                <p>© 2026 NOMAD. Мандруй красиво.</p>
+                <div class="social-links"><a href="#">Instagram</a><a href="#">Telegram</a></div>
+            </div>
+        </div>
+    </footer>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
-        integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
         crossorigin="anonymous"></script>
 </body>
 
