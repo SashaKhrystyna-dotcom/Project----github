@@ -21,3 +21,18 @@
     color: #fff;
     font-weight: 700;
 }
+
+.carousel-section {
+    background-color: #fff;
+}
+
+.gallery-image {
+    height: 520px;
+    object-fit: cover;
+}
+
+@media (max-width: 767.98px) {
+    .gallery-image {
+        height: 320px;
+    }
+}
